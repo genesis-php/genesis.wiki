@@ -1,0 +1,3 @@
+- Methods descriptions
+- Propagate arguments info runMethods
+- Git cloneRepo & submodule update (+ git working dir)
